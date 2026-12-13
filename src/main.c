@@ -27,12 +27,15 @@
 #define IMU_ROTATION_CONFIRM_SAMPLES 5
 #define IMU_QUIET_CONFIRM_SAMPLES 50
 
-// TEKOÄLYN KÄYTTÖ:
-// Konsta: käytin tekoälyä apuna ui_taskin ensimmäisen version tekemisessä 
-// (opin samalla paljon), mutta kun päätimme luopua queue-systeemistä, ymmärsin 
-// jo hyvin miten kaikki toimii ja kirjoitin uuden version itse. 
-// 
-// 
+/*
+TEKOÄLYN KÄYTTÖ:
+Konsta: käytin tekoälyä apuna ui_taskin ensimmäisen version tekemisessä
+(opin samalla paljon), mutta kun päätimme luopua queue-systeemistä, ymmärsin
+jo hyvin miten kaikki toimii ja kirjoitin uuden version itse.
+
+Aapo: Käytin tekoälyä sensor_taskin suunnittelussa ja apuna IMU-mittausdatan
+keräämisessä ja tulkitsemisessa.
+*/
 
 enum program_state
 {
