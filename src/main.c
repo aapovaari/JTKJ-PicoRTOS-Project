@@ -35,6 +35,9 @@ jo hyvin miten kaikki toimii ja kirjoitin uuden version itse.
 
 Aapo: Käytin tekoälyä sensor_taskin suunnittelussa ja apuna IMU-mittausdatan
 keräämisessä ja tulkitsemisessa.
+
+Meeko: En kysynyt tekoälyltä koodin teossa mitään, mutta VSCodeen sisältyvä tekoälyä on käytetty 
+luomaan perus koodi rakenteita kuten looppeja etc.
 */
 
 enum program_state
